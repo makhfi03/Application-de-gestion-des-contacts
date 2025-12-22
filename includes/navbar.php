@@ -9,7 +9,7 @@
 
     <div class="collapse navbar-collapse justify-content-end">
       <ul class="navbar-nav">
-        <!-- Utilisateur NON connecté -->
+        
         <li class="nav-item">
           <a class="nav-link" href="login.php">Connexion</a>
         </li>

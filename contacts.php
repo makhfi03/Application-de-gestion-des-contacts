@@ -58,6 +58,7 @@
     <button type="submit" class="btn btn-success w-100">Enregistrer</button>
   </form>
 </div>
+<?php include 'includes/footer.php'; ?>
 
 </body>
 </html>

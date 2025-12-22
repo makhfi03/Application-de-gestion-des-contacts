@@ -9,7 +9,9 @@
 </head>
 <body>
 
-<?php include 'includes/navbar.php'; ?>
+<?php include 'includes/navbar.php'; 
+
+?>
 
 <div class="container text-center mt-5">
   <h1 class="text-primary">Bienvenue</h1>
@@ -19,5 +21,6 @@
   <a href="login.php" class="btn btn-outline-primary btn-lg">Connexion</a>
 </div>
 
+<?php include 'includes/footer.php'; ?>
 </body>
 </html>

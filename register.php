@@ -8,7 +8,8 @@
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-      <?php include 'config.php'; ?>
+      <?php include 'config.php';
+  require 'includes/navbar.php'; ?>
 
 <div class="container mt-5">
   <div class="row justify-content-center">
@@ -39,6 +40,7 @@
     </div>
   </div>
 </div>
+<?php include 'includes/footer.php'; ?>
 
 </body>
 </html>
