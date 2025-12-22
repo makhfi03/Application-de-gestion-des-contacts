@@ -8,7 +8,9 @@
     <title>Page de connection</title>
 </head>
 <body>
-  <?php include 'config.php'; ?>
+  <?php include 'config.php';
+  require 'includes/navbar.php';
+  ?>
  
     <div class="container mt-5">
   <div class="row justify-content-center">

@@ -9,7 +9,8 @@
 </head>
 <body>
       <?php include 'config.php';
-      include 'pageLogin.php'; ?>
+      include 'pageLogin.php';
+      include 'includes/navbarConnecte.php'; ?>
 
 <div class="container mt-5">
   <div class="card shadow-sm">
